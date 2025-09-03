@@ -1,0 +1,6 @@
+{
+    "python.analysis.extraPaths": [
+        "c:\\Users\\rracharla\\.vscode\\extensions\\ms-security.ms-sentinel-0.1.0\\python"
+    ],
+    "editor.experimental.asyncTokenizationVerification": false
+}
